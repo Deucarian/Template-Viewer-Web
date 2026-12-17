@@ -1,6 +1,6 @@
 {
   "packageId": "com.deucarian.template.viewer.web",
-  "displayName": "Deucarian Web Viewer Adapter",
+  "displayName": "KernKit Web Viewer Adapter",
   "samplePolicy": "playable-scene",
   "operationalPackage": true,
   "ownedCapabilities": [],

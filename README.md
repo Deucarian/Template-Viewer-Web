@@ -1,4 +1,4 @@
-# Deucarian Web Viewer Adapter
+# KernKit Web Viewer Adapter
 
 `com.deucarian.template.viewer.web` connects the platform-neutral
 `com.deucarian.template.viewer` application to a WebGL browser host. It owns
@@ -43,7 +43,7 @@ the package's `Samples~` folder.
    WebGL builds.
 3. Open `Tools > Deucarian > Control Center...`, choose **Communication >
    Command Routing**, then choose **Live Tester** and run a generated scenario.
-4. In the Deucarian Build Pipeline Manager, synchronize the **Web Viewer
+4. In the KernKit Build Pipeline Manager, synchronize the **Web Viewer
    Template** provider to create project-owned development and production
    scenes and WebGL Build Profiles. A product definition makes the same
    provider target the product's existing real scene instead.
