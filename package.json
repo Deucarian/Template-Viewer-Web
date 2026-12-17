@@ -1,8 +1,8 @@
 {
   "name": "com.deucarian.template.viewer.web",
   "version": "0.6.1",
-  "displayName": "Deucarian Web Viewer Adapter",
-  "description": "WebGL adapter for the platform-neutral Deucarian Viewer Template, with secure browser commands, page lifecycle projection, a local browser harness, and one declarative product build workflow.",
+  "displayName": "KernKit Web Viewer Adapter",
+  "description": "WebGL adapter for the platform-neutral KernKit Viewer Template, with secure browser commands, page lifecycle projection, a local browser harness, and one declarative product build workflow.",
   "unity": "6000.0",
   "license": "MIT",
   "author": {
@@ -13,7 +13,7 @@
     "url": "git+https://github.com/Deucarian/Template-Viewer-Web.git"
   },
   "keywords": [
-    "deucarian",
+    "kernkit", "kernkits",
     "template",
     "viewer",
     "adapter",
